@@ -1,6 +1,6 @@
 # PhyloCloud
 
-**Beautiful phylogenetic diversity, without changing the tree.**
+**See where selected genomes sit within a large reference phylogeny.**
 
 PhyloCloud is a Python command-line tool for drawing large reference phylogenies as soft, species-coloured **diversity clouds** or fine botanical **canopies**, with the exact connecting branches of selected genomes highlighted in the foreground.
 
@@ -13,6 +13,12 @@ The scientific structure comes from **one original Newick tree and one shared la
 **Status:** early open-source prototype (v0.3 development). We welcome feedback and contributions. The existing v0.2 `publication` and `soft_cloud` modes remain available; native `cloud` and `canopy` are experimental new modes. [Design](docs/DESIGN_SPEC.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Issues](https://github.com/Benizao1980/PhyloCloud/issues)
 
 For **Linux HPC clusters**, including headless batch jobs and reproducible real-data commands, see the [HPC installation and reproduction guide](docs/HPC.md).
+
+## Start here
+
+- [Try the synthetic example](#quick-start-about-two-minutes) to see the figures and files PhyloCloud produces.
+- [Use an existing phylogeny](#use-your-own-phylogeny) for a research figure.
+- [Interpret the plot](#how-to-interpret-the-picture) before choosing a visual style or reporting a result.
 
 ## Quick start (about two minutes)
 
